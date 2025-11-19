@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biodata - Engineering Student</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 210mm;
+      min-height: 297mm;
+      margin: auto;
+      padding: 20px;
+      box-sizing: border-box;
+      background: #e9e9e9;
+    }
+
+    .page {
+      background: white;
+      width: 100%;
+      min-height: 100%;
+      padding: 40px;
+      border: 1px solid #000;
+      box-sizing: border-box;
+    }
+
+    h2 {
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 30px;
+      margin-top: 5px;
+      margin-bottom: 30px;
+      text-decoration: underline;
+    }
+
+    .photo {
+      width: 140px;
+      height: 180px;
+      border: 2px solid #000;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    .row {
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    strong {
+      width: 200px;
+      display: inline-block;
+    }
+
+    .btn {
+      padding: 10px 15px;
+      border: none;
+      background: #007bff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-right: 10px;
+      margin-top: 20px;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <h2>Biodata</h2>
+
+    <img src="yourphoto.jpg" class="photo" alt="Student Photo" />
+
+    <div class="row"><strong>Name :</strong> Muskan.S.Pathan</div>
+    <div class="row"><strong>Father's Name :</strong> Shanulla Khan</div>
+    <div class="row"><strong>Mother's Name :</strong> Reshma</div>
+    <div class="row"><strong>DOB :</strong> 17 / 01 / 2005</div>
+    <div class="row"><strong>Gender :</strong> Female</div>
+    <div class="row"><strong>Branch :</strong> B.E. Computer Science & Engineering</div>
+    <div class="row"><strong>College :</strong> Maratha Mandal Engineering College</div>
+    <div class="row"><strong>Email :</strong> muskan@gmail.com</div>
+    <div class="row"><strong>Phone :</strong> 9176543210</div>
+    <div class="row"><strong>Address :</strong> 7th Cross Ujwal Nagar, Belagavi</div>
+    <div class="row"><strong>Languages Known :</strong> English, Urdu, Kannada</div>
+    <div class="row"><strong>Hobbies :</strong> Coding,Reading,Sketching</div>
+
+    <button class="btn" onclick="goToResume()">View Resume</button>
+    <button class="btn" onclick="downloadPage()">Download Biodata</button>
+  </div>
+
+  <script>
+    function goToResume() {
+      window.location.href = "resume.html";
+    }
+
+    function downloadPage() {
+      window.print();
+    }
+  </script>
+
+</body>
+</html>
